@@ -1,0 +1,6 @@
+{
+  "name": "PSX Screener",
+  "description": "PSX (Pakistan Stock Exchange) intraday quantitative stock screener with technical scoring, Shariah KMI-30 filtering, and PSX circuit breaker trade levels.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

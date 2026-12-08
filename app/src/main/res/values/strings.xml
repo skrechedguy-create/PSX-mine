@@ -1,0 +1,25 @@
+<resources>
+    <string name="app_name">PSX Screener</string>
+    <string name="dashboard_title">PSX INTRADAY</string>
+    <string name="dashboard_subtitle">Quantitative Equity Radar</string>
+    <string name="shariah_filter_label">KMI-30 Shariah</string>
+    <string name="shariah_badge">KMI-30</string>
+    <string name="settings_title">Backend Server</string>
+    <string name="settings_subtitle">Configure your FastAPI screener endpoint URL</string>
+    <string name="settings_url_label">Backend Base URL</string>
+    <string name="settings_url_hint">http://10.0.2.2:8000/</string>
+    <string name="settings_save">Save &amp; Sync</string>
+    <string name="settings_reset">Reset Default</string>
+    <string name="settings_cancel">Cancel</string>
+    <string name="action_refresh">Refresh</string>
+    <string name="action_retry">Retry Scan</string>
+    <string name="action_settings">Backend settings</string>
+    <string name="market_open">MARKET OPEN</string>
+    <string name="market_closed">MARKET CLOSED</string>
+    <string name="empty_title">No Qualifying Setups</string>
+    <string name="empty_message">No stocks currently pass the 20 PKR, 250K volume, and circuit-breaker safety filters.</string>
+    <string name="error_title">Connection Issue</string>
+    <string name="circuit_clamped_note">Levels clamped to PSX daily circuit band</string>
+    <string name="source_live_backend">Live Backend</string>
+    <string name="source_direct_psx">Direct PSX Mode</string>
+</resources>
